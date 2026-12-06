@@ -1,4 +1,4 @@
-FROM koalaman/shellcheck-alpine:v0.11.0
+FROM koalaman/shellcheck-alpine:v0.12.0
 
 RUN apk add --no-cache git
 
